@@ -1,0 +1,173 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.3.2 (Python 3.10.5 on win32)" generated="2025-10-05T22:49:09.364140" rpa="false" schemaversion="5">
+<suite id="s1" name="Blazemeter" source="C:\Users\balaj\OneDrive\Desktop\robot-framework\blazemeter.robot">
+<test id="s1-t1" name="Book Flight Successfully" line="21">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:10.534822" level="INFO">Opening browser 'chrome' to base url 'https://blazedemo.com/'.</msg>
+<arg>${URL}</arg>
+<arg>chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2025-10-05T22:49:10.534822" elapsed="4.660923"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2025-10-05T22:49:15.196762" elapsed="0.091332"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:15.294180" level="INFO">Selecting options from selection list 'name=fromPort' by value Paris.</msg>
+<arg>name=fromPort</arg>
+<arg>${FROM}</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-05T22:49:15.290113" elapsed="0.216716"/>
+</kw>
+<kw name="Select From List By Value" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:15.512906" level="INFO">Selecting options from selection list 'name=toPort' by value Buenos Aires.</msg>
+<arg>name=toPort</arg>
+<arg>${TO}</arg>
+<doc>Selects options from selection list ``locator`` by ``values``.</doc>
+<status status="PASS" start="2025-10-05T22:49:15.510868" elapsed="0.179866"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:15.690734" level="INFO">Clicking button 'xpath=//input[@value='Find Flights']'.</msg>
+<arg>xpath=//input[@value='Find Flights']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:15.690734" elapsed="0.626418"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//input[@value='Choose This Flight']</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-05T22:49:16.317152" elapsed="0.112724"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:16.429876" level="INFO">Clicking button 'xpath=//input[@value='Choose This Flight']'.</msg>
+<arg>xpath=//input[@value='Choose This Flight']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:16.429876" elapsed="0.915706"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=inputName</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-05T22:49:17.345582" elapsed="0.059655"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:17.406528" level="INFO">Typing text 'John Doe' into text field 'id=inputName'.</msg>
+<arg>id=inputName</arg>
+<arg>${NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:17.406528" elapsed="0.354500"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:17.766088" level="INFO">Typing text '123 Main St' into text field 'id=address'.</msg>
+<arg>id=address</arg>
+<arg>${ADDRESS}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:17.765188" elapsed="0.346441"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:18.111629" level="INFO">Typing text 'Anytown' into text field 'id=city'.</msg>
+<arg>id=city</arg>
+<arg>${CITY}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:18.111629" elapsed="0.293665"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:18.407346" level="INFO">Typing text 'CA' into text field 'id=state'.</msg>
+<arg>id=state</arg>
+<arg>${STATE}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:18.406137" elapsed="0.270854"/>
+</kw>
+<kw name="Execute Javascript" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:18.676991" level="INFO">Executing JavaScript:
+window.scrollBy(0, 1000)
+Without any arguments.</msg>
+<arg>window.scrollBy(0, 1000)</arg>
+<doc>Executes the given JavaScript code with possible arguments.</doc>
+<status status="PASS" start="2025-10-05T22:49:18.676991" elapsed="0.015646"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:18.703050" level="INFO">Typing text '12345' into text field 'id=zipCode'.</msg>
+<arg>id=zipCode</arg>
+<arg>${ZIP}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:18.692637" elapsed="0.320099"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>id=cardType</arg>
+<arg>5s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-05T22:49:19.012736" elapsed="0.067334"/>
+</kw>
+<kw name="Select From List By Label" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:19.080070" level="INFO">Selecting options from selection list 'id=cardType' by label Visa.</msg>
+<arg>id=cardType</arg>
+<arg>${CARD_TYPE}</arg>
+<doc>Selects options from selection list ``locator`` by ``labels``.</doc>
+<status status="PASS" start="2025-10-05T22:49:19.080070" elapsed="0.226734"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:19.306804" level="INFO">Typing text '12345' into text field 'id=creditCardNumber'.</msg>
+<arg>id=creditCardNumber</arg>
+<arg>${CARD_NUMBER}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:19.306804" elapsed="0.283472"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:19.601285" level="INFO">Typing text '12' into text field 'id=creditCardMonth'.</msg>
+<arg>id=creditCardMonth</arg>
+<arg>${EXP_MONTH}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:19.601285" elapsed="0.342922"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:19.944207" level="INFO">Typing text '2025' into text field 'id=creditCardYear'.</msg>
+<arg>id=creditCardYear</arg>
+<arg>${EXP_YEAR}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:19.944207" elapsed="0.277151"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:20.222245" level="INFO">Typing text 'John' into text field 'id=nameOnCard'.</msg>
+<arg>id=nameOnCard</arg>
+<arg>${CARD_NAME}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:20.222245" elapsed="0.286623"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:20.508868" level="INFO">Clicking button 'xpath=//input[@value='Purchase Flight']'.</msg>
+<arg>xpath=//input[@value='Purchase Flight']</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2025-10-05T22:49:20.508868" elapsed="0.882244"/>
+</kw>
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>xpath=//h1[contains(text(),'Thank you for your purchase today!')]</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2025-10-05T22:49:21.391112" elapsed="0.057265"/>
+</kw>
+<kw name="Capture Page Screenshot" owner="SeleniumLibrary">
+<msg time="2025-10-05T22:49:21.655019" level="INFO" html="true">&lt;/td&gt;&lt;/tr&gt;&lt;tr&gt;&lt;td colspan="3"&gt;&lt;a href="selenium-screenshot-8.png"&gt;&lt;img src="selenium-screenshot-8.png" width="800px"&gt;&lt;/a&gt;</msg>
+<doc>Takes a screenshot of the current page and embeds it into a log file.</doc>
+<status status="PASS" start="2025-10-05T22:49:21.448377" elapsed="0.209416"/>
+</kw>
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2025-10-05T22:49:21.657793" elapsed="2.653648"/>
+</kw>
+<status status="PASS" start="2025-10-05T22:49:10.531792" elapsed="13.779649"/>
+</test>
+<status status="PASS" start="2025-10-05T22:49:09.366160" elapsed="14.945281"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+</tag>
+<suite>
+<stat name="Blazemeter" id="s1" pass="1" fail="0" skip="0">Blazemeter</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
